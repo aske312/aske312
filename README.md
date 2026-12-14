@@ -25,6 +25,8 @@ each with its own releases and updates.
 
 ### ✨ Products and installation
 
+[📥 Download repositories and install applications](INSTALL.md#en)
+
 | Product | Purpose | Get started |
 | :--- | :--- | :--- |
 | 🖥️ [**Nodera Client**](https://github.com/aske312/nodera-client-pc) | Mihomo subscriptions, TUN and Proxy on Windows | [Download installer](https://github.com/aske312/nodera-client-pc/releases/latest/download/Nodera-Setup.exe), then add your subscription with **+** |
@@ -43,6 +45,21 @@ Relay. See each install guide for supported operating systems and architectures.
 
 AI and Telegram are separate components. Ordinary bot commands and subscription
 access work without an AI model.
+
+### 🧰 Technology stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Web interfaces** | React, TypeScript, Next.js API / vinext, Vite, Tailwind CSS, QR codes |
+| **Server API** | Python 3, FastAPI, Starlette, Uvicorn, Pydantic, HTTPX, gRPC / Protobuf |
+| **Windows client** | Python 3.12+, PySide6 / Qt 6, HTTPX, PyYAML, Windows DPAPI |
+| **Relay nodes** | Python standard library, asyncio, TCP / UDP, authenticated control API |
+| **Network services** | Mihomo, Xray-core, WireGuard / AmneziaWG, OpenVPN, IKEv2, Hysteria2, TUIC, VLESS / REALITY / XHTTP, Shadowsocks, Trojan, Snell |
+| **AI and Telegram** | Chat Completions-compatible APIs, MCP, Telethon, Telegram Bot API, pypdf |
+| **Data and security** | SQLite, JSON / YAML, cryptography, OpenSSL, Ed25519 signatures, Windows DPAPI |
+| **Server environment** | Debian / Ubuntu, systemd, Caddy, Bash, Node.js, npm |
+| **Verification** | Python unittest / pytest, Node.js test runner, TypeScript checks, ESLint, Ruff, native network and package checks |
+| **Build and delivery** | Git / GitHub, manually dispatched GitHub Actions on local runners, QEMU Linux builders, Go toolchains, PyInstaller, Inno Setup, verified Release archives |
 
 ### 📚 Documentation
 
@@ -64,6 +81,8 @@ Nodera объединяет эти задачи в самостоятельны�
 
 ### ✨ Продукты и установка
 
+[📥 Как скачать репозитории и установить приложения](INSTALL.md#ru)
+
 | Продукт | Назначение | Начать работу |
 | :--- | :--- | :--- |
 | 🖥️ [**Nodera Client**](https://github.com/aske312/nodera-client-pc) | Подписки Mihomo, TUN и Proxy на Windows | [Скачайте установщик](https://github.com/aske312/nodera-client-pc/releases/latest/download/Nodera-Setup.exe), затем добавьте подписку кнопкой **+** |
@@ -82,6 +101,21 @@ Nodera объединяет эти задачи в самостоятельны�
 
 ИИ-помощник и Telegram-бот — отдельные компоненты. Обычные команды бота
 и доступ к подпискам работают без модели ИИ.
+
+### 🧰 Используемый стек
+
+| Область | Технологии |
+| :--- | :--- |
+| **Веб-интерфейсы** | React, TypeScript, Next.js API / vinext, Vite, Tailwind CSS, QR-коды |
+| **Серверный API** | Python 3, FastAPI, Starlette, Uvicorn, Pydantic, HTTPX, gRPC / Protobuf |
+| **Windows-клиент** | Python 3.12+, PySide6 / Qt 6, HTTPX, PyYAML, Windows DPAPI |
+| **Relay-узлы** | Стандартная библиотека Python, asyncio, TCP / UDP, защищённый API управления |
+| **Сетевые сервисы** | Mihomo, Xray-core, WireGuard / AmneziaWG, OpenVPN, IKEv2, Hysteria2, TUIC, VLESS / REALITY / XHTTP, Shadowsocks, Trojan, Snell |
+| **ИИ и Telegram** | API с поддержкой Chat Completions, MCP, Telethon, Telegram Bot API, pypdf |
+| **Данные и защита** | SQLite, JSON / YAML, cryptography, OpenSSL, подписи Ed25519, Windows DPAPI |
+| **Серверное окружение** | Debian / Ubuntu, systemd, Caddy, Bash, Node.js, npm |
+| **Проверки** | Python unittest / pytest, тесты Node.js, проверка типов TypeScript, ESLint, Ruff, нативные сетевые и пакетные проверки |
+| **Сборка и выпуск** | Git / GitHub, ручные задания GitHub Actions на локальных раннерах, Linux-сборщики QEMU, Go toolchains, PyInstaller, Inno Setup, проверяемые архивы Releases |
 
 ### 📚 Документация
 
