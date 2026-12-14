@@ -29,12 +29,12 @@ each with its own releases and updates.
 
 | Product | Purpose | Get started |
 | :--- | :--- | :--- |
-| 🖥️ [**Nodera Client**](https://github.com/aske312/nodera-client-pc) | Mihomo subscriptions, TUN and Proxy on Windows | [Download installer](https://github.com/aske312/nodera-client-pc/releases/latest/download/Nodera-Setup.exe), then add your subscription with **+** |
-| 🛡️ [**PRO Panel**](https://github.com/aske312/pro-panel) | Subscriptions, devices and network services | [Linux archive](https://github.com/aske312/pro-panel/releases/tag/pro-latest) · [Install guide](https://github.com/aske312/pro-panel#en-install) |
-| ⚡ [**Light Panel**](https://github.com/aske312/light-panel) | Personal connections and VPS monitoring | [Linux archive](https://github.com/aske312/light-panel/releases/tag/light-latest) · [Install guide](https://github.com/aske312/light-panel#en-install) |
-| 🔁 [**Relay Agent**](https://github.com/aske312/agent-relay) | TCP/UDP forwarding through separate nodes | Install from your panel, or use the [standalone installer](https://github.com/aske312/agent-relay#en-install) |
-| 🧠 [**AI Assistant**](https://github.com/aske312/nodera-ai-agent) | Conversations, web research and documents | PRO → Components → **AI assistant** · [Setup](https://github.com/aske312/nodera-ai-agent/blob/ai-agent/docs/USAGE.md#en) |
-| ✉️ [**Telegram Bot**](https://github.com/aske312/nodera-telegram-bot) | Subscriptions, support and notifications | PRO → Components → **Telegram bot** · [Setup](https://github.com/aske312/nodera-telegram-bot/blob/bot/docs/USAGE.md#en) |
+| 🖥️ [**Nodera Client**](https://github.com/aske312/nodera-client-pc) | Mihomo subscriptions, TUN and Proxy on Windows | [Git → build installer](INSTALL.md#client-en) |
+| 🛡️ [**PRO Panel**](https://github.com/aske312/pro-panel) | Subscriptions, devices and network services | [Install from Git](INSTALL.md#pro-en) |
+| ⚡ [**Light Panel**](https://github.com/aske312/light-panel) | Personal connections and VPS monitoring | [Install from Git](INSTALL.md#light-en) |
+| 🔁 [**Relay Agent**](https://github.com/aske312/agent-relay) | TCP/UDP forwarding through separate nodes | [Install from Git](INSTALL.md#relay-en) |
+| 🧠 [**AI Assistant**](https://github.com/aske312/nodera-ai-agent) | Conversations, web research and documents | [Git runtime + PRO](INSTALL.md#ai-en) |
+| ✉️ [**Telegram Bot**](https://github.com/aske312/nodera-telegram-bot) | Subscriptions, support and notifications | [Git runtime + PRO](INSTALL.md#bot-en) |
 
 **Platforms:** Windows 10/11 x64 for the desktop client; Linux for panels and
 Relay. See each install guide for supported operating systems and architectures.
@@ -85,12 +85,12 @@ Nodera объединяет эти задачи в самостоятельны�
 
 | Продукт | Назначение | Начать работу |
 | :--- | :--- | :--- |
-| 🖥️ [**Nodera Client**](https://github.com/aske312/nodera-client-pc) | Подписки Mihomo, TUN и Proxy на Windows | [Скачайте установщик](https://github.com/aske312/nodera-client-pc/releases/latest/download/Nodera-Setup.exe), затем добавьте подписку кнопкой **+** |
-| 🛡️ [**PRO Panel**](https://github.com/aske312/pro-panel) | Подписки, устройства и сетевые сервисы | [Linux-архив](https://github.com/aske312/pro-panel/releases/tag/pro-latest) · [Установка](https://github.com/aske312/pro-panel#ru-install) |
-| ⚡ [**Light Panel**](https://github.com/aske312/light-panel) | Персональные подключения и мониторинг VPS | [Linux-архив](https://github.com/aske312/light-panel/releases/tag/light-latest) · [Установка](https://github.com/aske312/light-panel#ru-install) |
-| 🔁 [**Relay Agent**](https://github.com/aske312/agent-relay) | Пересылка TCP/UDP через отдельные узлы | Из панели или через [отдельный установщик](https://github.com/aske312/agent-relay#ru-install) |
-| 🧠 [**ИИ-помощник**](https://github.com/aske312/nodera-ai-agent) | Общение, поиск в интернете и документы | PRO → Компоненты → **ИИ-ассистент** · [Настройка](https://github.com/aske312/nodera-ai-agent/blob/ai-agent/docs/USAGE.md#ru) |
-| ✉️ [**Telegram-бот**](https://github.com/aske312/nodera-telegram-bot) | Подписки, поддержка и уведомления | PRO → Компоненты → **Telegram-бот** · [Настройка](https://github.com/aske312/nodera-telegram-bot/blob/bot/docs/USAGE.md#ru) |
+| 🖥️ [**Nodera Client**](https://github.com/aske312/nodera-client-pc) | Подписки Mihomo, TUN и Proxy на Windows | [Git → сборка установщика](INSTALL.md#client-ru) |
+| 🛡️ [**PRO Panel**](https://github.com/aske312/pro-panel) | Подписки, устройства и сетевые сервисы | [Установка из Git](INSTALL.md#pro-ru) |
+| ⚡ [**Light Panel**](https://github.com/aske312/light-panel) | Персональные подключения и мониторинг VPS | [Установка из Git](INSTALL.md#light-ru) |
+| 🔁 [**Relay Agent**](https://github.com/aske312/agent-relay) | Пересылка TCP/UDP через отдельные узлы | [Установка из Git](INSTALL.md#relay-ru) |
+| 🧠 [**ИИ-помощник**](https://github.com/aske312/nodera-ai-agent) | Общение, поиск в интернете и документы | [Runtime из Git + PRO](INSTALL.md#ai-ru) |
+| ✉️ [**Telegram-бот**](https://github.com/aske312/nodera-telegram-bot) | Подписки, поддержка и уведомления | [Runtime из Git + PRO](INSTALL.md#bot-ru) |
 
 **Платформы:** Windows 10/11 x64 для клиента; Linux для панелей и Relay.
 Поддерживаемые ОС и архитектуры указаны в инструкции соответствующего продукта.
