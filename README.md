@@ -3,9 +3,6 @@
 # Nodera
 
 **Connections · Server management · Assistance**
-
-**Подключения · Управление серверами · Ассистент**
-
 </div>
 
 <details>
