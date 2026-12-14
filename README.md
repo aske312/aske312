@@ -1,18 +1,14 @@
 <div align="center">
-
 # Nodera
-
 **Connections · Server management · Assistance**
 </div>
 
 <details>
 <summary><strong>English</strong></summary>
-
 Independent applications for connecting devices, managing network services
 and working with an assistant. Each product has its own releases and updates.
 
 ## Products and installation
-
 | Product | Purpose | Installation |
 | :--- | :--- | :--- |
 | [**Nodera Client**](https://github.com/aske312/nodera-client-pc) | Windows client for Mihomo subscriptions, TUN and Proxy | [Download installer](https://github.com/aske312/nodera-client-pc/releases/latest/download/Nodera-Setup.exe), then add your subscription with **+** |
@@ -26,31 +22,26 @@ and working with an assistant. Each product has its own releases and updates.
 Relay. Choose the server architecture and OS listed in the product's install guide.
 
 ## How it fits together
-
 ![Nodera architecture: PRO provides subscriptions to the Windows client and manages Relay, AI and Telegram components; Light also manages Relay.](https://raw.githubusercontent.com/aske312/Nodera/main/assets/overview.en.svg)
 
 The AI assistant and Telegram Bot are separate components. Ordinary bot commands
 and subscription access work without an AI model.
 
 ## Documentation
-
-[Windows client](https://github.com/aske312/nodera-client-pc#readme) ·
-[PRO](https://github.com/aske312/pro-panel/blob/pro/docs/README.md) ·
-[Light](https://github.com/aske312/light-panel/blob/light/docs/README.md) ·
-[Relay](https://github.com/aske312/agent-relay/blob/agent/docs/README.md) ·
-[AI assistant](https://github.com/aske312/nodera-ai-agent/blob/ai-agent/docs/USAGE.md) ·
+[Windows client](https://github.com/aske312/nodera-client-pc#readme)·
+[PRO](https://github.com/aske312/pro-panel/blob/pro/docs/README.md)·
+[Light](https://github.com/aske312/light-panel/blob/light/docs/README.md)·
+[Relay](https://github.com/aske312/agent-relay/blob/agent/docs/README.md)·
+[AI assistant](https://github.com/aske312/nodera-ai-agent/blob/ai-agent/docs/USAGE.md)·
 [Telegram Bot](https://github.com/aske312/nodera-telegram-bot/blob/bot/docs/USAGE.md)
-
 </details>
 
 <details open>
 <summary><strong>Русский</strong></summary>
-
 Самостоятельные приложения для подключения устройств, управления сетевыми
 сервисами и работы с ассистентом. У каждого продукта свои релизы и обновления.
 
 ## Продукты и установка
-
 | Продукт | Назначение | Установка |
 | :--- | :--- | :--- |
 | [**Nodera Client**](https://github.com/aske312/nodera-client-pc) | Windows-клиент для подписок Mihomo, TUN и Proxy | [Скачайте установщик](https://github.com/aske312/nodera-client-pc/releases/latest/download/Nodera-Setup.exe), затем добавьте подписку кнопкой **+** |
@@ -64,19 +55,16 @@ and subscription access work without an AI model.
 Поддерживаемые ОС и архитектуры сервера указаны в инструкции соответствующего продукта.
 
 ## Как всё связано
-
 ![Схема Nodera: PRO выдаёт подписки Windows-клиенту и управляет Relay, ИИ и Telegram-компонентами; Light также управляет Relay.](https://raw.githubusercontent.com/aske312/Nodera/main/assets/overview.ru.svg)
-
 ИИ-помощник и Telegram-бот — отдельные компоненты. Обычные команды бота
 и доступ к подпискам работают без модели ИИ.
 
 ## Документация
-
-[Windows-клиент](https://github.com/aske312/nodera-client-pc#readme) ·
-[PRO](https://github.com/aske312/pro-panel/blob/pro/docs/README.md) ·
-[Light](https://github.com/aske312/light-panel/blob/light/docs/README.md) ·
-[Relay](https://github.com/aske312/agent-relay/blob/agent/docs/README.md) ·
-[ИИ-помощник](https://github.com/aske312/nodera-ai-agent/blob/ai-agent/docs/USAGE.md) ·
+[Windows-клиент](https://github.com/aske312/nodera-client-pc#readme)·
+[PRO](https://github.com/aske312/pro-panel/blob/pro/docs/README.md)·
+[Light](https://github.com/aske312/light-panel/blob/light/docs/README.md)·
+[Relay](https://github.com/aske312/agent-relay/blob/agent/docs/README.md)·
+[ИИ-помощник](https://github.com/aske312/nodera-ai-agent/blob/ai-agent/docs/USAGE.md)·
 [Telegram-бот](https://github.com/aske312/nodera-telegram-bot/blob/bot/docs/USAGE.md)
 
 </details>
