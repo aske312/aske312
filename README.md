@@ -25,7 +25,7 @@ Relay. Choose the server architecture and OS listed in the product's install gui
 
 ## How it fits together
 
-![Nodera architecture: PRO provides subscriptions to the Windows client and manages Relay, AI and Telegram components; Light also manages Relay.](https://raw.githubusercontent.com/aske312/Nodera/main/assets/overview.en.svg)
+![Nodera architecture: PRO provides subscriptions to the Windows client and manages Relay, AI and Telegram components; Light also manages Relay.](assets/overview.en.svg)
 
 The AI assistant and Telegram Bot are separate components. Ordinary bot commands
 and subscription access work without an AI model.
@@ -61,7 +61,7 @@ and subscription access work without an AI model.
 
 ## Как всё связано
 
-![Схема Nodera: PRO выдаёт подписки Windows-клиенту и управляет Relay, ИИ и Telegram-компонентами; Light также управляет Relay.](https://raw.githubusercontent.com/aske312/Nodera/main/assets/overview.ru.svg)
+![Схема Nodera: PRO выдаёт подписки Windows-клиенту и управляет Relay, ИИ и Telegram-компонентами; Light также управляет Relay.](assets/overview.ru.svg)
 ИИ-помощник и Telegram-бот — отдельные компоненты. Обычные команды бота
 и доступ к подпискам работают без модели ИИ.
 

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title desc">
+<title id="title">Nodera application overview</title><desc id="desc">PRO connects with the desktop client, Relay, AI and Telegram; Light connects with Relay. Telegram can use AI.</desc>
+<style>text{font-family:Segoe UI,Arial,sans-serif}.title{font-size:19px;font-weight:600;fill:#14243c}.sub{font-size:12px;fill:#52637d}.label{font-size:12px;fill:#52637d}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6280ab"/></marker></defs>
+<rect width="960" height="380" rx="20" fill="#f5f8fd"/>
+<g fill="none" stroke="#6280ab" stroke-width="2" marker-end="url(#arrow)">
+<path d="M236 105H380"/>
+<path d="M236 255H380"/>
+<path d="M236 125H270Q288 125 288 143V235Q288 255 308 255H380"/>
+<path d="M136 65V42Q136 24 154 24H782Q800 24 800 42V65"/>
+<path d="M236 140H300Q318 140 318 158V322Q318 340 336 340H782Q800 340 800 322V295"/>
+<path d="M800 215V145" stroke-dasharray="5 5"/>
+</g>
+<text x="308" y="91" text-anchor="middle" class="label">Profiles</text>
+<text x="308" y="241" text-anchor="middle" class="label">Control</text>
+<text x="812" y="184" class="label">AI chat</text>
+<g><rect x="36" y="65" width="200" height="80" rx="14" fill="#ffffff" stroke="#d7e0ee"/><text x="136" y="98" text-anchor="middle" class="title">PRO Panel</text><text x="136" y="121" text-anchor="middle" class="sub">Subscriptions and services</text></g><g><rect x="36" y="215" width="200" height="80" rx="14" fill="#ffffff" stroke="#d7e0ee"/><text x="136" y="248" text-anchor="middle" class="title">Light Panel</text><text x="136" y="271" text-anchor="middle" class="sub">Personal connections</text></g><g><rect x="380" y="65" width="200" height="80" rx="14" fill="#ffffff" stroke="#d7e0ee"/><text x="480" y="98" text-anchor="middle" class="title">Nodera Client</text><text x="480" y="121" text-anchor="middle" class="sub">Windows</text></g><g><rect x="380" y="215" width="200" height="80" rx="14" fill="#ffffff" stroke="#d7e0ee"/><text x="480" y="248" text-anchor="middle" class="title">Relay Agent</text><text x="480" y="271" text-anchor="middle" class="sub">TCP / UDP forwarding</text></g><g><rect x="700" y="65" width="200" height="80" rx="14" fill="#ffffff" stroke="#d7e0ee"/><text x="800" y="98" text-anchor="middle" class="title">AI Assistant</text><text x="800" y="121" text-anchor="middle" class="sub">Research and documents</text></g><g><rect x="700" y="215" width="200" height="80" rx="14" fill="#ffffff" stroke="#d7e0ee"/><text x="800" y="248" text-anchor="middle" class="title">Telegram Bot</text><text x="800" y="271" text-anchor="middle" class="sub">Commands and notifications</text></g>
+</svg>
